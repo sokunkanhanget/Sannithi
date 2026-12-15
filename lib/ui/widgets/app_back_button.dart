@@ -24,8 +24,7 @@ class AppBackButton extends StatelessWidget{
         minimumSize: Size(75, 40),
         side: const BorderSide(
           color: Colors.black,
-        )
-
+        ),
       ),
       child: Text(label),
     );

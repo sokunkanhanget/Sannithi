@@ -7,7 +7,7 @@ void main() {
       body: Center(
         child: Column(
           children: [
-            AppBackButton(),
+            
           ],
         ),
       ),
