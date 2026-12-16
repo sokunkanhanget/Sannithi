@@ -32,7 +32,7 @@ class Productcard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(productName,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 24,
                       fontWeight: FontWeight.w600,
                       color: Colors.black,
@@ -41,7 +41,7 @@ class Productcard extends StatelessWidget {
                   SizedBox(height: 8),
 
                   Text("\$$price",
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.w300,
                       color: Colors.black,
@@ -50,7 +50,7 @@ class Productcard extends StatelessWidget {
                   SizedBox(height: 8),
 
                   Text("In Stock: $stockQuantity",
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.w300,
                       color: Colors.black,
@@ -64,13 +64,13 @@ class Productcard extends StatelessWidget {
               children: [
                 IconButton(
                   onPressed: onEdit,
-                  icon: const Icon(Icons.edit),
+                  icon: Icon(Icons.edit),
                 ),
                 SizedBox(width: 5),
 
                 IconButton(
                   onPressed: onDelete,
-                  icon: const Icon(Icons.delete),
+                  icon: Icon(Icons.delete),
                 ),
               ],
             ),
