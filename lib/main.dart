@@ -1,17 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:sannithi_app/ui/widgets/app_back_button.dart';
+import 'package:sannithi_app/ui/screens/welcome_screen.dart';
 
 void main() {
-  runApp( MaterialApp(
-    home: Scaffold(
-      body: Center(
-        child: Column(
-          children: [
-            
-          ],
-        ),
-      ),
-    ),
-
+  runApp(const MaterialApp(
+    debugShowCheckedModeBanner: false,
+    home: WelcomeScreen(),
   ));
 }
