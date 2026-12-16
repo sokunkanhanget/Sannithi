@@ -22,6 +22,7 @@ class Productcardsummary extends StatelessWidget {
         children: [
           Expanded(
             child: Text(product.name,
+              maxLines: 1,
               style: TextStyle(
                 fontSize: 24,
                 fontWeight: FontWeight.w400,
